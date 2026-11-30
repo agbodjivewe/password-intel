@@ -4,7 +4,14 @@ __pycache__/
 .ipynb_checkpoints/
 node_modules/
 web/dist/
-# Données issues d'une fuite réelle : jamais versionnées
+
+# Données issues d'une fuite réelle : jamais versionnées, ni brutes ni dérivées.
+# Chacun régénère data/processed/ avec : python src/relabel.py -n 0
 data/raw/
+data/processed/
+
+# Artefacts régénérables
 models/*.pkl
+data/lexicon/
+
 .env
