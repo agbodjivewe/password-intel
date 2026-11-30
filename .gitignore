@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+web/dist/
+# Données issues d'une fuite réelle : jamais versionnées
+data/raw/
+models/*.pkl
+.env
